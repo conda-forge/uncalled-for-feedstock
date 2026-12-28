@@ -1,5 +1,5 @@
 {% set name = "uncalled-for" %}
-{% set version = "0.7.0" %}
+{% set version = "0.8.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 4ab3b32a9467a947597ca1435636b1238e658b6c7a61639e1a2c11f9b3130070
+  sha256: 1b8170bdb966dadf630413490121e3f67fca785e56a84e48585e0db5bf2018cf
 
 build:
   number: 0
